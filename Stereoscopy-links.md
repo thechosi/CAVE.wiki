@@ -5,3 +5,7 @@ Example project:
 
 Unity documentation:
 * https://docs.unity3d.com/Manual/StereoscopicRendering.html
+
+Cinema Pro Cams:
+* https://cinema-suite.com/cinema-pro-cams/
+* https://www.youtube.com/watch?v=K4CONyMucyI
