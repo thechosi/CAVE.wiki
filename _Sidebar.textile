@@ -1,4 +1,4 @@
-General
+*General*
 "About our Project":https://github.com/thechosi/CAVE/wiki
 "Our Team":https://github.com/thechosi/CAVE/wiki/Our-Team
 
