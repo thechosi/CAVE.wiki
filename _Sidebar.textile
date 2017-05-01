@@ -1,3 +1,9 @@
+"Home":https://github.com/thechosi/CAVE/wiki
+
+Team Deployment
+* How To:https://github.com/thechosi/CAVE/wiki/Deployment
+
+
 Team Configuration
 * "ConfigTool":https://github.com/thechosi/CAVE/wiki/ConfigTool
 * "Protocol":https://github.com/thechosi/CAVE/wiki/Team-Config-(Protocol)
