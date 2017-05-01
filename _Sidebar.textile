@@ -1,2 +1,2 @@
 Configuration
-* Protocol:https://github.com/thechosi/CAVE/wiki/ConfigTool
+* "Protocol":https://github.com/thechosi/CAVE/wiki/ConfigTool
