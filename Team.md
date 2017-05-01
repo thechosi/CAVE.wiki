@@ -1,17 +1,17 @@
 # Leader
-Verena Maria Zieglmeier
+* Verena Maria Zieglmeier
 
 # 3D Scenarios with Unity
-Bastian Breidl
-Thomas Rindfleisch
+* Bastian Breidl
+* Thomas Rindfleisch
 
 # Middleware-Team
-Oliver Danneschwski
-Michael Roland Rösch
-Sebastian Johann Anhofer
-Nicola Ingrid Kolb
-Dominik Winkelbauer
-Lukas Hermann Gerischer
-Stefan Kevin Brigl
-Thomas Ochsenkühn
-Marco Langer
+* Oliver Danneschwski
+* Michael Roland Rösch
+* Sebastian Johann Anhofer
+* Nicola Ingrid Kolb
+* Dominik Winkelbauer
+* Lukas Hermann Gerischer
+* Stefan Kevin Brigl
+* Thomas Ochsenkühn
+* Marco Langer
