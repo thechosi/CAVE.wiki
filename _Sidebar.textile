@@ -1,2 +1,3 @@
-Configuration
-* "Protocol":https://github.com/thechosi/CAVE/wiki/ConfigTool
+Team Configuration
+* "ConfigTool":https://github.com/thechosi/CAVE/wiki/ConfigTool
+* "Protocol":https://github.com/thechosi/CAVE/wiki/Team-Config-(Protocol)
