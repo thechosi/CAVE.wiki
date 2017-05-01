@@ -2,6 +2,9 @@ General
 "About our Project":https://github.com/thechosi/CAVE/wiki
 "Our Team":https://github.com/thechosi/CAVE/wiki/Our-Team
 
+*Synchronize*
+"Particles":https://github.com/thechosi/CAVE/wiki/Synchronisation-of-Particles
+
 *Deployment*
 "How To":https://github.com/thechosi/CAVE/wiki/Deployment
 
@@ -20,3 +23,4 @@ General
 
 *Link Collection*
 "Stereoscopy":https://github.com/thechosi/CAVE/wiki/Stereoscopy-links
+"Unity Cluster Package":https://github.com/thechosi/CAVE/wiki/Unity-Cluster-Package
