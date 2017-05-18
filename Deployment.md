@@ -2,7 +2,7 @@
 
 The deployment scripts can be used manually by running them with the correct parameters (help shows up if you don't give parameters) or by simply using our GUI that does the work for you. Just enter your CAVE configuration and project and hit deploy/start.
 
-# Which Applications
+# Applications used
 
 * Visual Basic GUI
 * Batch Scripts
