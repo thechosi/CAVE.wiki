@@ -8,10 +8,11 @@ As end result we will build the game Jenga as application for the CAVE.
 # Our Project Name:
 Our Project has still no name. Here a possible name ideas for our Project:
 
-- jave
-- jengave
+* jave
+* jengave
 * Jenga unchained 
 * Junity 
 * Jenga VR 
 * 3D jenga 
 * jenity 
+* 3Denga
