@@ -11,7 +11,7 @@
 * Sebastian Johann Anhofer
 * Nicola Ingrid Kolb
 * Dominik Winkelbauer
-* Lukas Hermann Gerischer
+* Lukas Gerischer
 * Stefan Kevin Brigl
 * Thomas Ochsenkühn
 * Marco Langer
