@@ -10,7 +10,7 @@ To start the ConfigTool you have to open the .exe-File in the ConfigTool-Folder.
 
 The you will find the general Configuration Overview.
 
-[ct1.png]
+![](https://github.com/thechosi/CAVE/blob/master/documentation/images/configtool/ct1.png)
 
 # Import the Configuration-File in ConfigTool
 
