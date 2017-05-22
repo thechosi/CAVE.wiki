@@ -16,7 +16,7 @@ The you will find the general Configuration Overview.
 
 To import the Configuration-File you have too choose "File" and "Open". Now you can choose the Main-Folder of the Project. The Tool will find the ConfigTool automatically.
 
-[ct2.png]
+![](https://github.com/thechosi/CAVE/blob/master/documentation/images/configtool/ct2.png)
 
 # Save the Configuration
 
@@ -24,9 +24,9 @@ After you open the Project you can see on the left side all computers. If you ch
 
 With "Save Configuration" you will save the Configuration.
 
-[ct3.png]
+![](https://github.com/thechosi/CAVE/blob/master/documentation/images/configtool/ct3.png)
 
-# Deploy/Update/Start the Project
+#Deploy/Update/Start the Project
 
 You can also deploy, update or start the project over this tool. You can use the three buttons at the right top corner. 
 
@@ -34,4 +34,4 @@ You can also deploy, update or start the project over this tool. You can use the
 * Update: This option is to update a project. If you still work on this. It saves many times.
 * Start: The project will start.
 
-[ct4.png]
+![](https://github.com/thechosi/CAVE/blob/master/documentation/images/configtool/ct4.png)
