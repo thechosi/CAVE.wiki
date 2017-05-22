@@ -1,3 +1,7 @@
+# At the beginning
+
+It is very important to have the ConfigTool in the same Folder which includes "Master_StartUnity.bat" and "ProjektVerteilen.bat". These Batch Files copies the Project Files to the several Slave-Computers
+
 # Start the Tool
 
 To start the ConfigTool you have to open the .exe-File in the ConfigTool Folder.
