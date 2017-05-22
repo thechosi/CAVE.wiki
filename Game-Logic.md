@@ -5,9 +5,9 @@ If tower falls while your turn your score increases.
 
 You can change number of players in DynamicTower Object.
 
-
-# Script InteractableItem:
+# Scripts:
+Script InteractableItem:
 Collision detection of bricks with ground. If one brick (except first row) touches the ground you lose.
 
-# Script TopBlockPlacer:
+Script TopBlockPlacer:
 Calculates the angle of you placed brick. Only in correct angle you can change Player (+/- 30°).
