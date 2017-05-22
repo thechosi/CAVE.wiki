@@ -1,6 +1,8 @@
-# At the beginning
+# Before the beginning
 
-It is very important to have the ConfigTool in the same Folder which includes "Master_StartUnity.bat" and "ProjektVerteilen.bat". These Batch Files copies the Project Files to the several Slave-Computers
+It is very important to have the ConfigTool in the same Folder which includes "Master_StartUnity.bat" and "ProjektVerteilen.bat". These Batch Files copies the Project Files to the several Slave-Computers.
+
+Also the Project Main-Folder have to use the same name as the .exe File which is included (e.g. The Foldername is "Test" and includes "Test.exe" and "Test_Data"-Folder).
 
 # Start the Tool
 
@@ -10,12 +12,26 @@ The you will find the general Configuration Overview.
 
 [ct1.png]
 
-# Open the Config
+# Import the Configuration-File in ConfigTool
 
-To open the Config you have too choose "File" and "Open". Now you can choose the xml-File with the Config.
+To import the Configuration-File you have too choose "File" and "Open". Now you can choose the Main-Folder of the Project. The Tool will find the ConfigTool automatically.
+
+[ct2.png]
 
 # Save the Configuration
 
-After you choose the Configuration File you can see on the left side all computers. If you choose one of them, then you can configure each of them. 
+After you open the Project you can see on the left side all computers. If you choose one of them, then you can configure it. 
 
-With "Save Configuration" you can choose the Save Path for the config. You can override the old file or create a new one
+With "Save Configuration" you will save the Configuration.
+
+[ct3.png]
+
+# Deploy/Update/Start the Project
+
+You can also deploy, update or start the project over this tool. You can use the three buttons at the right top corner. 
+
+* Deploy: Delete all old Projects on Slave Machines and deploys the choosen Project
+* Update: This option is to update a project. If you still work on this. It saves many times.
+* Start: The project will start.
+
+[ct4.png]
