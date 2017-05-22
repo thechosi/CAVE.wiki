@@ -4,7 +4,11 @@ It is very important to have the ConfigTool in the same Folder which includes "M
 
 # Start the Tool
 
-To start the ConfigTool you have to open the .exe-File in the ConfigTool Folder.
+To start the ConfigTool you have to open the .exe-File in the ConfigTool-Folder.
+
+The you will find the general Configuration Overview.
+
+[ct1.png]
 
 # Open the Config
 
