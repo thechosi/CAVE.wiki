@@ -4,6 +4,8 @@ To integrate CAVE support into your Unity application there are a few steps to d
 
 Import our unity package into to your project
 
+_Add path to package_
+
 ## 2. Add NodeManager
 
 In the directory Assets/Cave/Prefabs you should find a prefab called NodeManager. Please add this prefab to your scene.
@@ -15,8 +17,9 @@ Make sure the script Cave.Synchronizer is executed before all other scripts: In 
 ## 4. Adjust your scripts
 
 Make sure you are using the synchronized input values in your scripts.
+
 _TODO: Add table_
 
 ## 5. Customize CAVE config
 
-After building your project you can configurate how your project should be displayed in the CAVE. See the [config tool documentation](https://github.com/thechosi/CAVE/wiki/ConfigTool) for further details how to do this.
+After building your project you can configure how your project should look like in the CAVE. See the [config tool documentation](https://github.com/thechosi/CAVE/wiki/ConfigTool) for further details how to do this.
