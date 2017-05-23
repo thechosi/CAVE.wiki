@@ -17,5 +17,7 @@ Calculates the angle of you placed brick. Only in correct angle you can change P
 
 Script TowerInteractivity:
 - Function select(): selects the first brick you want to select and highlights it with green colour. You can´t choose another one.
-- Function deselect(). deselects the selected brick. Only called when changing the player.
-- Function changeRow(): Changes the row of the selected brick to the top one. If the top row has already 3 bricks it adds one Row to the tower.
+- Function deselect(): deselects the selected brick. Only called when changing the player.
+- Function changeRow(): changes the row of the selected brick to the top one. If the top row has already 3 bricks it adds one Row to the tower.
+- Function NrOfPlayers(): returns number of players.
+
