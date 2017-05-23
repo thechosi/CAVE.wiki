@@ -35,3 +35,7 @@ You can also deploy, update or start the project over this tool. You can use the
 * Start: The project will start.
 
 ![](https://github.com/thechosi/CAVE/blob/master/documentation/images/configtool/ct4.png)
+
+If you click on one of these buttons, then a new window appears. If you see green Text, it works all fine, if you see red Text you have an error. 
+
+![](https://github.com/thechosi/CAVE/blob/master/documentation/images/configtool/ct5.png)
