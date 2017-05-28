@@ -14,6 +14,7 @@
 
 *Jenga*
 "Physics":https://github.com/thechosi/CAVE/wiki/Jenga-physics
+"Music":https://github.com/thechosi/CAVE/wiki/Jenga-music
 
 *Configuration*
 "ConfigTool":https://github.com/thechosi/CAVE/wiki/ConfigTool
