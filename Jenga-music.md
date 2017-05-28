@@ -34,9 +34,9 @@
 * if button in menu is pressed
   (functionality implemented in RadialButton.cs)
 
-* if Brick of Tower selected
+* if brick of tower selected
 
-* if Tower is destroyed
+* if tower is destroyed
   (functionality implemented in TowerInteractivity.cs)
 
 * location of mp3 files for music and sounds: 
