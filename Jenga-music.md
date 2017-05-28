@@ -30,6 +30,7 @@
   (functionality implemented in .......)
 
 ## Sounds
+(extra AudioSource for sounds)
 
 * if button in menu is pressed
   (functionality implemented in RadialButton.cs)
