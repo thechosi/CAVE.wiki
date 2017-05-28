@@ -24,7 +24,7 @@
   (functionality implemented in Update() of RadialMenu.cs)
 
 * BackgroundMusic can be paused/started in game via the menu
-  (functionality for buttons of menu regarding to the BackgroundMusic implemented in RadialMenuCanvas -> Option)
+  (functionality for buttons of menu regarding to the BackgroundMusic implemented in RadialMenuCanvas -> Interactable ->   Option)
 
 * the BackgroundMusic is deactivated for the clients
   (functionality implemented in .......)
