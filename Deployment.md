@@ -20,7 +20,7 @@ Since the possibilities in our CAVE (made by IMSYS) are very limited we had to r
 
 * Start
 1. give parameter (project name) to batch script
-2. batch script uses perl sockets to speak to JVM on clients which execute the command specified in <Deploy>
+2. batch script uses perl sockets to speak to JVM on clients which execute the command specified in Deploy Step 2.
 
 Because of these limitations porting the deployment scripts to a different CAVE setup likely requires modification.
 
