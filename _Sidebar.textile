@@ -4,7 +4,7 @@
 "Our Team":https://github.com/thechosi/CAVE/wiki/Our-Team
 
 *Synchronization*
-"Particles":https://github.com/thechosi/CAVE/wiki/Synchronisation-of-Particles
+"Concept":https://github.com/thechosi/CAVE/wiki/Concept
 
 *Deployment*
 "How To":https://github.com/thechosi/CAVE/wiki/Deployment
