@@ -70,3 +70,10 @@ You can also deploy, update or start the project over this tool. You can use the
 If you click on one of these buttons, then a new window appears. If you see green Text, it works all fine, if you see red Text you have an error. 
 
 ![](https://github.com/thechosi/CAVE/blob/master/documentation/images/configtool/ct5.png)
+
+
+# Edit Path on Slave Machine
+
+You can edit the Path on the Slave machines in the Config Tool. The MenuItem "Edit" and "Path to Slave" will open an new Input Box.
+
+Important: You have to change also the Network Folder to the new Slave-path in "ProjektVerteilen.bat"
