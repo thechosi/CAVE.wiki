@@ -5,6 +5,8 @@
 
 *Synchronization*
 "Concept":https://github.com/thechosi/CAVE/wiki/Concept
+"Particles": <Link>
+"Animation": <Link>
 
 *Project Jenga*
 "Sounds & Music":https://github.com/thechosi/CAVE/wiki/Jenga-music
