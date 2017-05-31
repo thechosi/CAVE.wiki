@@ -6,9 +6,9 @@ The Tool was programmed in VB.Net and is only useable under Windows.
 
 # Before the beginning
 
-It is very important to have the ConfigTool in the same Folder which includes "Master_StartUnity.bat" and "ProjektVerteilen.bat". These Batch Files copies the Project Files to the several Slave-Computers.
+It is very important to have the ConfigTool in the same Folder which includes `Master_StartUnity.bat` and `ProjektVerteilen.bat`. These Batch Files copies the Project Files to the several Slave-Computers.
 
-Also the Project Main-Folder have to use the same name as the .exe File which is included (e.g. The Foldername is "Test" and includes "Test.exe" and "Test_Data"-Folder).
+Also the Project Main-Folder have to use the same name as the .exe File which is included (e.g. The Foldername is "Test" and includes `Test.exe` and "Test_Data"-Folder).
 
 # Start the Tool
 
@@ -57,4 +57,4 @@ If you click on one of these buttons, then a new window appears. If you see gree
 
 You can edit the Path on the Slave machines in the Config Tool. The MenuItem "Edit" and "Path to Slave" will open an new Input Box.
 
-Important: You have to change also the Network Folder to the new Slave-path in "ProjektVerteilen.bat"
+Important: You have to change also the Network Folder to the new Slave-path in `ProjektVerteilen.bat`
