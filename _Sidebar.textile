@@ -12,8 +12,8 @@
 *Jenga*
 "Music":https://github.com/thechosi/CAVE/wiki/Jenga-music
 
-*Configuration*
-"ConfigTool":https://github.com/thechosi/CAVE/wiki/ConfigTool
+*ConfigTool*
+"General":https://github.com/thechosi/CAVE/wiki/ConfigTool
 
 *Link Collection*
 "Stereoscopy":https://github.com/thechosi/CAVE/wiki/Stereoscopy-links
