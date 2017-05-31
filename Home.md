@@ -26,6 +26,10 @@ TODO: Text about the Jenga Application (ideas, synchronization of objects, focal
 
 TODO: A text about the CAVE (What is the CAVE, why at the THI?, VR?, What use does it have?)
 
+# Additional Information (working environment)
+
+This project was tested on Windows machines. We cannot promise it works fine with Linux or Mac-Devices. 
+
 # Our Project Name:
 Our Project has still no name. Here a possible name ideas for our Project:
 
