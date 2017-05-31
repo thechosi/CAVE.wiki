@@ -6,14 +6,12 @@
 *Synchronization*
 "Concept":https://github.com/thechosi/CAVE/wiki/Concept
 
-*Deployment*
-"How To":https://github.com/thechosi/CAVE/wiki/Deployment
-
 *Jenga*
 "Music":https://github.com/thechosi/CAVE/wiki/Jenga-music
 
 *ConfigTool*
 "General":https://github.com/thechosi/CAVE/wiki/ConfigTool
+"Deployment":https://github.com/thechosi/CAVE/wiki/Deployment
 
 *Link Collection*
 "Stereoscopy":https://github.com/thechosi/CAVE/wiki/Stereoscopy-links
