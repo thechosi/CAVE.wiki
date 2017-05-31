@@ -32,7 +32,7 @@ With "Save Configuration" you will save the Configuration.
 
 ![](https://github.com/thechosi/CAVE/blob/master/documentation/images/configtool/ct3.png)
 
-#Deploy/Update/Start the Project
+# Deploy/Update/Start the Project
 
 You can also deploy, update or start the project over this tool. You can use the three buttons at the right top corner. 
 
