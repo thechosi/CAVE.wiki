@@ -12,7 +12,7 @@
 *ConfigTool*
 "General":https://github.com/thechosi/CAVE/wiki/ConfigTool
 "Deployment":https://github.com/thechosi/CAVE/wiki/Deployment
-"Configuration-File":https://github.com/thechosi/CAVE/wiki/ConfigFile
+"Configuration-File":https://github.com/thechosi/CAVE/wiki/The-Configuration-file
 
 *Source Collection*
 "Stereoscopy":https://github.com/thechosi/CAVE/wiki/Stereoscopy-links
