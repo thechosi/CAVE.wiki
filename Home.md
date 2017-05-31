@@ -30,7 +30,11 @@ A detailed Information about this game, you can find in the menu more points.
 
 # The CAVE
 
-TODO: A text about the CAVE (What is the CAVE, why at the THI?, VR?, What use does it have?)
+The CAVE is a cubic space for the projection of a three-dimensional illusion world. 
+
+Four sides (front, bottom, right and left) are irradiated by two beams each, resulting in a 3D effect. Using 3D glasses creates the illusion that the object is in the middle of the room.
+
+![](https://raw.githubusercontent.com/thechosi/CAVE/master/documentation/images/home/cave1.png)
 
 # Additional Information (working environment)
 
