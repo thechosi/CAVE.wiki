@@ -1,3 +1,9 @@
+# ConfigTool - General
+
+The ConfigTool is GUI to configure the applications for the CAVE. It will reads the `node-config.xml` and gets the values of each properties to show it in a GUI. Also it has Buttons, to start the project or deploy it on the Slave-Computers.
+
+The Tool was programmed in VB.Net and is only useable under Windows.
+
 # Before the beginning
 
 It is very important to have the ConfigTool in the same Folder which includes "Master_StartUnity.bat" and "ProjektVerteilen.bat". These Batch Files copies the Project Files to the several Slave-Computers.
