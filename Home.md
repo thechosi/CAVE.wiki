@@ -10,7 +10,7 @@ Our main task was to run a Unity project at the CAVE. In this case, different sc
 
 After a brainstorming about these games we decided to create the game "Jenga" as application for the CAVE.
 
-# Brainstorming (Games for the CAVE)
+# Brainstorming (Application for the CAVE)
 
 We make a big brainstorming to think about the application for the CAVE. You can find all our ideas under following URL: https://www.mindmeister.com/879872983/projekt-ideen​
 
