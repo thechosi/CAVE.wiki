@@ -8,7 +8,7 @@ The project started in 2017 at the Technical University of Ingolstadt (Technisch
 
 Our main task was to run a Unity project at the CAVE. In this case, different scenes with particles and animations should be used, as well as the use of controllers (such as a steering wheel or a fly-stick). All of these requirements should be solved in a Game.
 
-After a brainstorming about these games we decided to create the game "Jenga" as applocation for the CAVE. 
+After a brainstorming about these games we decided to create the game "Jenga" as application for the CAVE.
 
 # Brainstorming (Games for the CAVE)
 
