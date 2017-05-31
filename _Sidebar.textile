@@ -6,8 +6,8 @@
 *Synchronization*
 "Concept":https://github.com/thechosi/CAVE/wiki/Concept
 
-*Jenga*
-"Music":https://github.com/thechosi/CAVE/wiki/Jenga-music
+*Project Jenga*
+"Sounds & Music":https://github.com/thechosi/CAVE/wiki/Jenga-music
 
 *ConfigTool*
 "General":https://github.com/thechosi/CAVE/wiki/ConfigTool
