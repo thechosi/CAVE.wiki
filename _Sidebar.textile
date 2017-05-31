@@ -8,7 +8,8 @@
 "Particles": <Link>
 "Animation": <Link>
 
-*Project Jenga*
+*Jenga Application*
+"Rules and How-To": <Link>
 "Sounds & Music":https://github.com/thechosi/CAVE/wiki/Jenga-music
 
 *ConfigTool*
