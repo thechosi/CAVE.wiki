@@ -5,19 +5,18 @@
 
 *Synchronization*
 "Concept":https://github.com/thechosi/CAVE/wiki/Concept
-"Particles": <Link>
-"Animation": <Link>
+TODO "Particles": <Link>
+TODO "Animation": <Link>
 
 *CAVE / Virtual Reality*
-"Interpupillary distance": <Link>
+TODO "Interpupillary distance": <Link>
 
 *Jenga Application in Unity*
-"Rules and How-To": <Link>
 "Sounds & Music":https://github.com/thechosi/CAVE/wiki/Jenga-music
-"Game-Logic": <Link>
-"Physics": <Link>
-"Flystick": <Link>
-"Cameras": <Link>
+TODO "Game-Logic": <Link>
+TODO "Physics": <Link>
+TODO "Flystick": <Link>
+TODO "Cameras": <Link>
 
 *ConfigTool*
 "General":https://github.com/thechosi/CAVE/wiki/ConfigTool
