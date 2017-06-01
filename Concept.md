@@ -1,8 +1,8 @@
-As every image (one per wall and one per eye) is rendered by an own pc, we had to find a way how to synchronize them over a LAN. To achieve a precise but also fast synchronization, we used to basic concepts.
+As every image (one per wall and one per eye) is rendered by an own pc, we had to find a way how to synchronize them over a LAN. To achieve a precise but also fast synchronization, we used two basic concepts.
 
 ## Framelocking / Lockstep
 
-The lockstep algorithm is a wide known method for synchronizing without having to exchange the translation/rotation/scale of every object in every frame. The basic idea is to just synchronize all input values like mouse position, current time, delta time etc. and as on every machine runs the same code, the rendered output will also be the same, if the calculations are fully deterministic.
+The lockstep algorithm is a wide known method for synchronizing without having to exchange the translation/rotation/scale of every object in every frame. The basic idea is to just synchronize all input values like mouse position, current time, delta time etc. and as every machine runs the same code, the rendered output will also be the same (if the calculations are fully deterministic).
 
 Here you can see what happens in every frame:
 
