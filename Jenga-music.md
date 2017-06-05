@@ -29,6 +29,13 @@
 * the BackgroundMusic is deactivated for the clients
   (functionality implemented in .......)
 
+* music links:
+
+    https://www.youtube.com/watch?v=R4Ztv51x4_Q
+    https://www.youtube.com/watch?v=BbOiqJJ5RxU
+    https://www.youtube.com/watch?v=I3xKltMXJ8w
+    https://www.youtube.com/watch?v=PUL6DDhZViY
+
 ## Sounds
 (extra AudioSource for sounds)
 
