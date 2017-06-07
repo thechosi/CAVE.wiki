@@ -16,9 +16,9 @@ Make sure the script Cave.Synchronizer is executed before all other scripts: In 
 
 ## 4. Adjust your scripts
 
-Make sure you are using the synchronized input values in your scripts.
+It is very likely that you have to adjust the scripts of your projects. This is necessary as you need to make sure you are using synchronized parameters instead of the ones unity provides which are just local.
 
-_TODO: Add table_
+You can find all necessary steps in the synchronization chapter.
 
 ## 5. Customize CAVE config
 
