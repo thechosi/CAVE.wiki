@@ -24,6 +24,10 @@ All you have to do is to use the methods our package provides instead of the cla
 | - | InputSynchronizer.GetFlyStickButtonDown(int buttonChannel) |
 | - | InputSynchronizer.GetFlyStickButtonUp(int buttonChannel) |
 
+## What does not work?
+
+* GetKey*() methods do not support KeyCode parameter
+
 ## How it works
 
 At the beginning of every Update() call the master sends the current axes and button states to all slaves. Axes states are sent every frame, buttons/keys only if they are pressed.
