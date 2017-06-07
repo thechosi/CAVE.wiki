@@ -5,7 +5,7 @@
 
 "*Synchronization*":https://github.com/thechosi/CAVE/wiki/Synchronization
 "Concept":https://github.com/thechosi/CAVE/wiki/Concept
-"Input":https://github.com/thechosi/CAVE/wiki/INput
+"Input":https://github.com/thechosi/CAVE/wiki/Input
 "Time":https://github.com/thechosi/CAVE/wiki/Time
 "Physics":https://github.com/thechosi/CAVE/wiki/Physics
 "Collision & Trigger":https://github.com/thechosi/CAVE/wiki/Collisions
