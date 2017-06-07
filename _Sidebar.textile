@@ -5,7 +5,6 @@
 
 "*Synchronization*":https://github.com/thechosi/CAVE/wiki/Synchronization
 "Concept":https://github.com/thechosi/CAVE/wiki/Concept
-"Overview":https://github.com/thechosi/CAVE/wiki/Overview
 "Input":https://github.com/thechosi/CAVE/wiki/INput
 "Time":https://github.com/thechosi/CAVE/wiki/Time
 "Physics":https://github.com/thechosi/CAVE/wiki/Physics
