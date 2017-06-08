@@ -18,7 +18,7 @@ TODO "Interpupillary distance": <Link>
 
 *Jenga Application in Unity*
 "Sounds & Music":https://github.com/thechosi/CAVE/wiki/Jenga-music
-TODO "Game-Logic": <Link>
+"Game-Logic":https://github.com/thechosi/CAVE/wiki/Game-Logic
 TODO "Physics": <Link>
 TODO "Flystick": <Link>
 TODO "Cameras": <Link>
