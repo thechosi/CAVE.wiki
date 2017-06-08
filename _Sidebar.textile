@@ -29,7 +29,7 @@ TODO "Cameras": <Link>
 "Add/remove Computers":https://github.com/thechosi/CAVE/wiki/ConfigTool#addremove-computers
 "Deploy/Update/Start project":https://github.com/thechosi/CAVE/wiki/ConfigTool#addremove-computers
 "Deployment process":https://github.com/thechosi/CAVE/wiki/Deployment
-"Configuration-File":https://github.com/thechosi/CAVE/wiki/The-Configuration-file
+"The Configuration-File":https://github.com/thechosi/CAVE/wiki/The-Configuration-file
 
 *Source Collection*
 "Stereoscopy":https://github.com/thechosi/CAVE/wiki/Stereoscopy-links
