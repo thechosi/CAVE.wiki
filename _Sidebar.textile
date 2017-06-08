@@ -28,7 +28,7 @@ TODO "Cameras": <Link>
 "Import Config-File":https://github.com/thechosi/CAVE/wiki/ConfigTool#import-the-configuration-file-in-configtool
 "Add/remove Computers":https://github.com/thechosi/CAVE/wiki/ConfigTool#addremove-computers
 "Deploy/Update/Start project":https://github.com/thechosi/CAVE/wiki/ConfigTool#addremove-computers
-"Deployment":https://github.com/thechosi/CAVE/wiki/Deployment
+"Deployment process":https://github.com/thechosi/CAVE/wiki/Deployment
 "Configuration-File":https://github.com/thechosi/CAVE/wiki/The-Configuration-file
 
 *Source Collection*
