@@ -42,6 +42,8 @@ Important: You have to change also the Network Folder to the new Slave-path in `
 
 Under the Computer List you will see two buttons to add or remove computers to the Configuration file.
 
+![](https://github.com/thechosi/CAVE/blob/master/documentation/images/configtool/ct6.png)
+
 The "+"-Button is to add further computers to the list. These computers are Slave Machines. 
 The "-"-Button is to remove computers in the list. A MessageBox will appear to prevent a misclick here. Also you can only remove the Slave-Machines, because we need always a Master Machine.
 
