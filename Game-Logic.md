@@ -10,7 +10,7 @@ You can change number of players in DynamicTower Object.
 
 # Scripts:
 Script InteractableItem:
-Collision detection of bricks with ground. If one brick except the first row and the brick youo selected touches the ground you lose.
+Collision detection of bricks with ground. If one brick except the first row and the brick you selected touches the ground you lose.
 
 Script TopBlockPlacer:
 Calculates the angle of you placed brick. Only in correct angle you can change Player (+/- 30°).
