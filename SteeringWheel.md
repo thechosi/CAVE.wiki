@@ -2,7 +2,7 @@
 
 ## Setup
 
-- Connect G29 to PC (USB)
+- Connect Steering Wheel (for us a Logitech G29) to PC (USB)
 
 - If drivers don‘t install automatically download from logitech
 
@@ -18,7 +18,7 @@
 
 - Change "Key or Mouse Button" to "Joystick Axis"
 
-- Set the correct Axis for the action you want
+- Set the correct Axis for the action you want (e.g. turning left/right)
 
 - Repeat for every input signal
 
