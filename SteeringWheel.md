@@ -1,6 +1,6 @@
 *Steering Wheel Integration*
 
-* Setup
+## Setup
 
 - Connect G29 to PC (USB)
 
@@ -10,7 +10,7 @@
 
 - Start Unity afterwards (to make sure it recognizes the hardware)
 
-* Input Manager
+## Input Manager
 
 - Go to Unity Input Manager
 
