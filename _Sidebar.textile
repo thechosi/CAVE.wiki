@@ -24,6 +24,9 @@ TODO "Physics": <Link>
 TODO "Flystick": <Link>
 TODO "Cameras": <Link>
 
+*Driving Simulation*
+Steering Wheel Integration
+
 *ConfigTool*
 "General":https://github.com/thechosi/CAVE/wiki/ConfigTool
 "Import Config-File":https://github.com/thechosi/CAVE/wiki/ConfigTool#import-the-configuration-file-in-configtool
