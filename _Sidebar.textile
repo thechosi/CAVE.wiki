@@ -25,7 +25,7 @@ TODO "Flystick": <Link>
 TODO "Cameras": <Link>
 
 *Driving Simulation*
-Steering Wheel Integration
+"Steering Wheel Integration":https://github.com/thechosi/CAVE/wiki/SteeringWheel
 
 *ConfigTool*
 "General":https://github.com/thechosi/CAVE/wiki/ConfigTool
