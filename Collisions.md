@@ -26,19 +26,23 @@ Synchronized collision and trigger events are only processed for game objects wh
 
 ## How it works
 
+Collisions are synchronized by the general EventSynchronizer.
+
 *TODO*
 
 ### Package
 
-| InputTCollisionMessage |
+| InputEventsMessage |
 |---|
-| int collisionsLength |
-| Collision[] collisions |
+| int eventsLength |
+| Event[] events |
 
 ### Subpackages
 
-| Collision |
+| Event |
 |---|
 | uint networkId |
-| uint otherNetworkId |
+| uint data |
 | short type |
+
+(type = OnCollisionEnter, OnCollisionExit, OnCollisionStay, OnTriggerEnter, OnTriggerExit, OnTriggerStay or OnClick)
