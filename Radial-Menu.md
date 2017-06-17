@@ -2,5 +2,8 @@
 What is the Radial Menu, How can i reach it with Flystick?
 
 # Menu Structure
+Menu Categories and what they do...
 
-# How to implement in Unity?
+
+# Implementation
+How to Implement in Unity...
