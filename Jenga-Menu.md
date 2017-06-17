@@ -6,10 +6,11 @@ The menu is made of different UI-Buttons:
 3. Settings-Button
 4. Exit-Button
 
+# How to interact with the Menu
 
-# The Game Menu
+If you hover with the fly-stick a menu point then it will highlighted green. You can press the trigger button (backside) to select it. 
 
-The Game Menu of Jenga has following structure:
+# The Game Menu Structure
 
 * Play (Start the Game with...)
    * 2 Players
