@@ -57,7 +57,7 @@ The structure is as follows
 This project was tested on Windows machines. We cannot promise it works fine with Linux or Mac-Devices. 
 
 # Our Project Name:
-Our Project has still no name. Here a possible name ideas for our Project:
+Our Project has the name **Jenga VR**. Here a possible name ideas for our Project:
 
 * jave
 * jengave
@@ -67,3 +67,5 @@ Our Project has still no name. Here a possible name ideas for our Project:
 * 3D jenga 
 * jenity 
 * 3Denga
+
+We choose the name with a voting and create a logo for it.
