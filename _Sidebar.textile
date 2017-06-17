@@ -23,7 +23,7 @@
 **TODO** "Radial Menu":https://github.com/thechosi/CAVE/wiki/Radial-Menu
 **TODO** "Physics":https://github.com/thechosi/CAVE/wiki/Physics-in-Jenga
 **TODO** "Flystick":https://github.com/thechosi/CAVE/wiki/The-ART-Flystick
-**TODO** "Cameras":https://github.com/thechosi/CAVE/wiki/Info-Screen
+**TODO** "Info-Screen":https://github.com/thechosi/CAVE/wiki/Info-Screen
 
 *Driving Simulation*
 "Steering Wheel Integration":https://github.com/thechosi/CAVE/wiki/SteeringWheel
