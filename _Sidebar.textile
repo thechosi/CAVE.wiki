@@ -14,16 +14,16 @@
 "Animations":https://github.com/thechosi/CAVE/wiki/Animations
 
 *CAVE / Virtual Reality*
-TODO "Interpupillary distance": <Link>
+**TODO** "Interpupillary distance": <Link>
 
 *Jenga VR in Unity*
 "Sounds & Music":https://github.com/thechosi/CAVE/wiki/Jenga-music
 "Game-Logic":https://github.com/thechosi/CAVE/wiki/Game-Logic
 "Main Menu":https://github.com/thechosi/CAVE/wiki/Jenga-Menu
-TODO "Radial Menu":https://github.com/thechosi/CAVE/wiki/Radial-Menu
-TODO "Physics":https://github.com/thechosi/CAVE/wiki/Physics-in-Jenga
-TODO "Flystick": <Link>
-TODO "Cameras": <Link>
+**TODO** "Radial Menu":https://github.com/thechosi/CAVE/wiki/Radial-Menu
+**TODO** "Physics":https://github.com/thechosi/CAVE/wiki/Physics-in-Jenga
+**TODO** "Flystick": <Link>
+**TODO** "Cameras": <Link>
 
 *Driving Simulation*
 "Steering Wheel Integration":https://github.com/thechosi/CAVE/wiki/SteeringWheel
