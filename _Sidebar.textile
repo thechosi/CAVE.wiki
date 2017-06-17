@@ -16,7 +16,7 @@
 *CAVE / Virtual Reality*
 TODO "Interpupillary distance": <Link>
 
-*Jenga Application in Unity*
+*Jenga VR in Unity*
 "Sounds & Music":https://github.com/thechosi/CAVE/wiki/Jenga-music
 "Game-Logic":https://github.com/thechosi/CAVE/wiki/Game-Logic
 "Main Menu":https://github.com/thechosi/CAVE/wiki/Jenga-Menu
