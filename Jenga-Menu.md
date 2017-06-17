@@ -7,3 +7,23 @@ The menu is made of different UI-Buttons:
 4. Exit-Button
 
 
+# The Game Menu
+
+The Game Menu of Jenga has following structure:
+
+* Play (Start the Game with...)
+   * 2 Players
+   * 3 Players
+   * 4 Players
+   * Back (Go Back to Main Menu)
+* Credits (Start the Credits)
+   * Back (Go Back to Main Menu)
+* Settings
+   * Music OFF/ON (Turn on/off the Background Music)
+   * Back
+* Exit
+
+
+
+
+
