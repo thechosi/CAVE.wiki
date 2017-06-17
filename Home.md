@@ -1,6 +1,6 @@
 Welcome to our Wiki!
 
-This Wiki is for our Jenga project and includes all information about it. 
+This Wiki is for our Jenga project "Jenga VR" and includes all information about it.
 
 # The project
 
