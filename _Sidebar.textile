@@ -1,5 +1,4 @@
 *General*
-"Jenga VR":https://github.com/thechosi/CAVE/wiki
 "Our Team":https://github.com/thechosi/CAVE/wiki/Our-Team
 "Quick start":https://github.com/thechosi/CAVE/wiki/quickstart
 
@@ -16,7 +15,7 @@
 *CAVE / Virtual Reality*
 **TODO** "Interpupillary distance":https://github.com/thechosi/CAVE/wiki/Interpupillary-distance
 
-*Jenga VR in Unity*
+"*Jenga VR in Unity*":https://github.com/thechosi/CAVE/wiki/Jenga
 "Sounds & Music":https://github.com/thechosi/CAVE/wiki/Jenga-music
 "Game-Logic":https://github.com/thechosi/CAVE/wiki/Game-Logic
 "Main Menu":https://github.com/thechosi/CAVE/wiki/Jenga-Menu
