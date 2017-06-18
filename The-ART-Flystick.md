@@ -1,6 +1,8 @@
 # General
 
-The ART Flystick is ...
+The ART Flystick 3 is ...
+
+![](https://raw.githubusercontent.com/thechosi/CAVE/master/documentation/images/flystick/fly.jpg)
 
 # Buttons and their functions
 
