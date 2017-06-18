@@ -1,5 +1,7 @@
 *Steering Wheel Integration*
 
+![](https://raw.githubusercontent.com/thechosi/CAVE/master/documentation/images/wheel/g29.png)
+
 ## Setup
 
 - Connect Steering Wheel (for us a Logitech G29) to PC (USB)
