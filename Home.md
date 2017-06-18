@@ -4,7 +4,7 @@ Welcome to our Wiki for our Unity CAVE package!
 
 ## Short description
 
-We developed a Unity package for making Unity Projects work on a CAVE. To make migration as easy as possible we provide a bunch of tools like synchronization on a cluster, configuration, projection etc. out of the box. For getting started with our package read the [Quick start guide](https://github.com/thechosi/CAVE/wiki/quickstart).
+We developed a Unity package for making Unity Projects work on a [CAVE](https://github.com/thechosi/CAVE/wiki/CAVE). To make migration as easy as possible we provide a bunch of tools like synchronization on a cluster, configuration, projection etc. out of the box. For getting started with our package read the [Quick start guide](https://github.com/thechosi/CAVE/wiki/quickstart).
 
 ## More detailed description
 
