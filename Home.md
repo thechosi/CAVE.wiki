@@ -6,6 +6,14 @@ Welcome to our Wiki for our Unity CAVE package!
 
 We developed a Unity package for making Unity Projects work on a CAVE. To make migration as easy as possible we provide a bunch of tools like synchronization on a cluster, configuration, projection etc. out of the box. For getting started with our package read the [Quick start guide](https://github.com/thechosi/CAVE/wiki/quickstart).
 
+## More detailed description
+
+For getting more information about a specific topic of our package you can find the documentation on multiple subpages:
+
+* [Synchronization](https://github.com/thechosi/CAVE/wiki/Synchronization)
+* [ConfigTool](https://github.com/thechosi/CAVE/wiki/ConfigTool)
+* [Jenga (example project)](https://github.com/thechosi/CAVE/wiki/Jenga)
+
 ## About the project
 
 The project started in 2017 at the Technical University of Ingolstadt (Technische Hochschule Ingolstadt, THI) as a student task in the field of computer science.
