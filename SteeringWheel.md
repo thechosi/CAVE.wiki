@@ -4,8 +4,7 @@
 
 - Connect Steering Wheel (for us a Logitech G29) to PC (USB)
 
-- If drivers don‘t install automatically download from logitech
-
+- If drivers don‘t install automatically download from [Logitech Website](http://support.logitech.com/de_de/product/g29-driving-force/downloads)
 - Wait for calibration
 
 - Start Unity afterwards (to make sure it recognizes the hardware)
