@@ -14,7 +14,7 @@
 "Animations":https://github.com/thechosi/CAVE/wiki/Animations
 
 *CAVE / Virtual Reality*
-**TODO** "Interpupillary distance": <Link>
+**TODO** "Interpupillary distance":https://github.com/thechosi/CAVE/wiki/Interpupillary distance
 
 *Jenga VR in Unity*
 "Sounds & Music":https://github.com/thechosi/CAVE/wiki/Jenga-music
