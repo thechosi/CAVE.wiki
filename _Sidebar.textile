@@ -13,7 +13,15 @@
 "GUI":https://github.com/thechosi/CAVE/wiki/GUI
 "Animations":https://github.com/thechosi/CAVE/wiki/Animations
 
-*CAVE / Virtual Reality*
+*ConfigTool*
+"General":https://github.com/thechosi/CAVE/wiki/ConfigTool
+"Import Config-File":https://github.com/thechosi/CAVE/wiki/ConfigTool#import-the-configuration-file-in-configtool
+"Add/remove Computers":https://github.com/thechosi/CAVE/wiki/ConfigTool#addremove-computers
+"Deploy/Update/Start project":https://github.com/thechosi/CAVE/wiki/ConfigTool#addremove-computers
+"Deployment process":https://github.com/thechosi/CAVE/wiki/Deployment
+"The Configuration-File":https://github.com/thechosi/CAVE/wiki/The-Configuration-file
+
+*Projection*
 **TODO** "Interpupillary distance":https://github.com/thechosi/CAVE/wiki/Interpupillary-distance
 
 "*Jenga VR in Unity*":https://github.com/thechosi/CAVE/wiki/Jenga
@@ -27,14 +35,6 @@
 
 *Driving Simulation*
 "Steering Wheel Integration":https://github.com/thechosi/CAVE/wiki/SteeringWheel
-
-*ConfigTool*
-"General":https://github.com/thechosi/CAVE/wiki/ConfigTool
-"Import Config-File":https://github.com/thechosi/CAVE/wiki/ConfigTool#import-the-configuration-file-in-configtool
-"Add/remove Computers":https://github.com/thechosi/CAVE/wiki/ConfigTool#addremove-computers
-"Deploy/Update/Start project":https://github.com/thechosi/CAVE/wiki/ConfigTool#addremove-computers
-"Deployment process":https://github.com/thechosi/CAVE/wiki/Deployment
-"The Configuration-File":https://github.com/thechosi/CAVE/wiki/The-Configuration-file
 
 *Source Collection*
 "Stereoscopy":https://github.com/thechosi/CAVE/wiki/Stereoscopy-links
