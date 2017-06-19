@@ -4,10 +4,18 @@ For testing of the Jenga VR application, we introduce an Flystick Simulator. It'
 
 # Keyboard keys and their functions
 
+## ???
+
 | Key | Function |
 |---|---|
-| Trigger Button | Choose a menu option or a jenga stone |
-| Left Button | ??? |
-| Middle Button | Generate a Sphere for better Jenga experience |
-| Right Button | ??? |
-| Joystick | Set position of camera |
+| Y | Up |
+| X | Down |
+| W | Forward |
+| S | Backward |
+| A | Left |
+| D | Right |
+
+| Key | Function |
+| --- | --- |
+| U | ??? |
+| J | ??? |
