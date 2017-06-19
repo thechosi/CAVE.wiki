@@ -13,13 +13,22 @@ Here an Image:
 | Left Button | ??? |
 | Middle Button | Generate a Sphere for better Jenga experience |
 | Right Button | ??? |
-| Cursor | Set position of camera |
+| Joystick | Set position of camera |
 
 # Technical Data
 
 | Interactions | |
 |---|---|
 | Buttons | 3 on top, 1 trigger button |
+| Joystick | 2D analog joystick |
+|---|---|
+| Radio Module | |
+| Type ID | IEEE 802.15.4 |
+| Frequency | ISM frequency range available: 2400.00 - 2483.50 MHz, 8 channels |
+| Transmission power | 1 mW |
+|---|---|
+| Performance | |
+|
 
 
 
