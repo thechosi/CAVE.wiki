@@ -14,5 +14,3 @@ Here a screenshot:
 | Close | Red | Close the Game |
 | Music on | Dark Green | Turn on the Music |
 | Music off | Grey | Turn off the Music |
-
-# Implementation
