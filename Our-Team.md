@@ -1,6 +1,5 @@
 # Leader
-| | Name: | Verena Maria Zieglmeier |
-| | Tätigkeiten | Test | 
+* Verena Maria Zieglmeier
 
 # 3D Scenarios with Unity
 * Bastian Breidl
