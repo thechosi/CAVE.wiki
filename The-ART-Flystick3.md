@@ -17,7 +17,7 @@ Here an Image:
 
 # Technical Data
 
-| Interactions |
+| Interactions | |
 |---|
 | Buttons | 3 on top, 1 trigger button |
 
