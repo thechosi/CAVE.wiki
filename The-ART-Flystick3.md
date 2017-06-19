@@ -18,7 +18,7 @@ Here an Image:
 # Technical Data
 
 | Interactions | |
-|------|
+|---|---|
 | Buttons | 3 on top, 1 trigger button |
 | Joystick | 2D analog joystick |
 |---|---|
@@ -28,7 +28,10 @@ Here an Image:
 | Transmission power | 1 mW |
 |---|---|
 | Performance | |
-|
+| Tracking range | approx. 4.5m |
+| Radio range | at least 7m |
+| Wired range | - |
+
 
 
 
