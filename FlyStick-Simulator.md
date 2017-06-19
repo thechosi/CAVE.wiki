@@ -15,7 +15,13 @@ For testing of the Jenga VR application, we introduce an Flystick Simulator. It'
 | A | Left |
 | D | Right |
 
+## Rotation
+
 | Key | Function |
 | --- | --- |
-| U | ??? |
-| J | ??? |
+| U | rotationVector.x += rotationSpeed |
+| J | rotationVector.x -= rotationSpeed |
+| H | rotationVector.z += rotationSpeed |
+| K | rotationVector.z -= rotationSpeed |
+| N | rotationVector.y += rotationSpeed |
+| M | rotationVector.y -= rotationSpeed |
