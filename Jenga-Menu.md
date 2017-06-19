@@ -6,6 +6,8 @@ The menu is made of different UI-Buttons:
 3. Settings-Button
 4. Exit-Button
 
+![](https://raw.githubusercontent.com/thechosi/CAVE/master/documentation/images/mainmenu/mainmenu1.png)
+
 # How to interact with the Menu
 
 If you hover with the fly-stick a menu point then it will highlighted green. You can press the trigger button (backside) to select it. 
