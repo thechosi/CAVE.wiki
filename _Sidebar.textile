@@ -17,6 +17,8 @@
 "Import Config-File":https://github.com/thechosi/CAVE/wiki/ConfigTool#import-the-configuration-file-in-configtool
 "Add/remove Computers":https://github.com/thechosi/CAVE/wiki/ConfigTool#addremove-computers
 "Deploy/Update/Start project":https://github.com/thechosi/CAVE/wiki/ConfigTool#addremove-computers
+
+*Configuration*
 "Deployment process":https://github.com/thechosi/CAVE/wiki/Deployment
 "The Configuration-File":https://github.com/thechosi/CAVE/wiki/The-Configuration-file
 
