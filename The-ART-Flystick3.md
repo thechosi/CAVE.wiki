@@ -9,10 +9,11 @@ Here an Image:
 
 | Button | Function |
 |---|---|
-| uint networkId |
-| Vector3 localPosition |
-| Vector3 localEulerAngles |
-| Vector3 localScale |
+| Trigger Button | Choose a menu option or a jenga stone |
+| Left Button | ??? |
+| Middle Button | Generate a Sphere for better Jenga experience |
+| Right Button | ??? |
+| Cursor | Set position of camera |
 
 # Technical Data
 
