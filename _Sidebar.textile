@@ -27,7 +27,7 @@
 "Sounds & Music":https://github.com/thechosi/CAVE/wiki/Jenga-music
 "Game-Logic":https://github.com/thechosi/CAVE/wiki/Game-Logic
 "Main Menu":https://github.com/thechosi/CAVE/wiki/Jenga-Menu
-**TODO** "Radial Menu":https://github.com/thechosi/CAVE/wiki/Radial-Menu
+"Radial Menu":https://github.com/thechosi/CAVE/wiki/Radial-Menu
 **TODO** "Physics":https://github.com/thechosi/CAVE/wiki/Physics-in-Jenga
 "Flystick":https://github.com/thechosi/CAVE/wiki/The-ART-Flystick3
 "Flystick Simulator":https://github.com/thechosi/CAVE/wiki/FlyStick-Simulator
