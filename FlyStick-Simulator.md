@@ -4,7 +4,7 @@ For testing of the Jenga VR application, we introduce an Flystick Simulator. It'
 
 # Keyboard keys and their functions
 
-## ???
+## Direction
 
 | Key | Function |
 |---|---|
