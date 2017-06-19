@@ -6,8 +6,13 @@ Here a screenshot:
 ![](https://raw.githubusercontent.com/thechosi/CAVE/master/documentation/images/radialmenu/radial1.png)
 
 # Menu Structure
-Menu Categories and what they do...
 
+| Menupoint | Color | Description |
+| --- | --- | --- |
+| Main Menu | Light Green | Go back to the Main Menu |
+| Reset | Blue | Resets the Game to the beginning |
+| Close | Red | Close the Game |
+| Music on | Dark Green | Turn on the Music |
+| Music off | Grey | Turn off the Music |
 
 # Implementation
-How to Implement in Unity...
