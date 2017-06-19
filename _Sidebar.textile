@@ -1,7 +1,7 @@
 *General*
 "Our Team":https://github.com/thechosi/CAVE/wiki/Our-Team
 "Quick start":https://github.com/thechosi/CAVE/wiki/quickstart
-"CAVE":https://github.com/thechosi/CAVE/wiki/CAVE
+"The CAVE":https://github.com/thechosi/CAVE/wiki/CAVE
 
 "*Synchronization*":https://github.com/thechosi/CAVE/wiki/Synchronization
 "Concept":https://github.com/thechosi/CAVE/wiki/Concept
