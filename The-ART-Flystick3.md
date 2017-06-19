@@ -21,16 +21,20 @@ Here an Image:
 |---|---|
 | Buttons | 3 on top, 1 trigger button |
 | Joystick | 2D analog joystick |
-|---|---|
 | Radio Module | |
 | Type ID | IEEE 802.15.4 |
 | Frequency | ISM frequency range available: 2400.00 - 2483.50 MHz, 8 channels |
 | Transmission power | 1 mW |
-|---|---|
 | Performance | |
 | Tracking range | approx. 4.5m |
 | Radio range | at least 7m |
 | Wired range | - |
+| Power Supply | |
+| Reachargeable batteries | N8-4L Li-Ion battery (3.7 V, 700 mAh)
+| Continuous operation | at least 8 hours |
+| Dimensions | |
+| Size | approx. 280 x 110 x 87 mm |
+| Weight | approx. 120 g |
 
 
 
