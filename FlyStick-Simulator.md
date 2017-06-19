@@ -25,3 +25,7 @@ For testing of the Jenga VR application, we introduce an Flystick Simulator. It'
 | K | rotationVector.z -= rotationSpeed |
 | N | rotationVector.y += rotationSpeed |
 | M | rotationVector.y -= rotationSpeed |
+
+# Script
+
+The Script calls `Moving.cs` and can be found in the Scripts-Folder.
