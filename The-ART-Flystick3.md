@@ -36,9 +36,5 @@ Here an Image:
 | Size | approx. 280 x 110 x 87 mm |
 | Weight | approx. 120 g |
 
-
-
-
-
-More Info
+# More Information & Product Site
 http://www.ar-tracking.com/products/interaction/flystick3/
