@@ -29,7 +29,7 @@
 "Main Menu":https://github.com/thechosi/CAVE/wiki/Jenga-Menu
 **TODO** "Radial Menu":https://github.com/thechosi/CAVE/wiki/Radial-Menu
 **TODO** "Physics":https://github.com/thechosi/CAVE/wiki/Physics-in-Jenga
-**TODO** "Flystick":https://github.com/thechosi/CAVE/wiki/The-ART-Flystick
+"Flystick":https://github.com/thechosi/CAVE/wiki/The-ART-Flystick3
 **TODO** "Info-Screen":https://github.com/thechosi/CAVE/wiki/Info-Screen
 
 *Driving Simulation*
