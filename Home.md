@@ -23,3 +23,13 @@ Our main task was to run a Unity project at the CAVE. In this case, different sc
 ## Additional Information (working environment)
 
 This project was tested on Windows machines. We cannot promise it works fine with Linux or Mac-Devices. 
+
+# Examples
+
+## Jenga 
+
+This is our Jenga VR application which we developed in the last months. You can find a full documentation in the right menu.
+
+## BasicTestScene
+
+This is our playground. We start with the "BasicTestScene"-project to test synchronizing, objects and network connections in Unity. It was written to test the performance and implementation.
