@@ -24,4 +24,5 @@ Script TowerInteractivity:
 - Function deselect(): deselects the selected brick. Only called when changing the player.
 - Function changeRow(): changes the row of the selected brick to the top one. If the top row has already 3 bricks it adds one Row to the tower.
 - Function NrOfPlayers(): returns number of players.
+- Function GetHeight(): returns the current height of the tower.
 
