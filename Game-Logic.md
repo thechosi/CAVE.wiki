@@ -9,11 +9,8 @@ The first player who doesn´t manage to put a brick on top because the tower fal
 # Controls:
 
 The game can be played with keyboard and Fly-Stick.
-
 You can use the Fly-Stick or Fly-Stick Simulator to grab or push bricks out of the jenga tower.
-
 After placing the brick in the correct angle (+/- 30°) you can change the player with "o".
-
 If the tower falls while your turn you lose and your score increases.
 
 
