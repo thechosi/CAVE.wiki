@@ -26,6 +26,10 @@ If you hover with the fly-stick a menu point then it will highlighted green. You
    * Back
 * Exit
 
+# How the buttons work
+
+If a button is pressed it invokes a function in the MenuGUI.cs script
+
 
 
 
