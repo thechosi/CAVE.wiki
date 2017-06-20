@@ -28,7 +28,7 @@
 "*Jenga VR in Unity*":https://github.com/thechosi/CAVE/wiki/Jenga
 "Sounds & Music":https://github.com/thechosi/CAVE/wiki/Jenga-music
 "Game-Logic":https://github.com/thechosi/CAVE/wiki/Game-Logic
-**TODO** "Main Menu":https://github.com/thechosi/CAVE/wiki/Jenga-Menu
+"Main Menu":https://github.com/thechosi/CAVE/wiki/Jenga-Menu
 "Radial Menu":https://github.com/thechosi/CAVE/wiki/Radial-Menu
 **TODO** "Flystick":https://github.com/thechosi/CAVE/wiki/The-ART-Flystick3
 **TODO** "Flystick Simulator":https://github.com/thechosi/CAVE/wiki/FlyStick-Simulator
