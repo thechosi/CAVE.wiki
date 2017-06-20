@@ -1,12 +1,16 @@
 # Controls:
 
-Use a Fly-Stick Simulation: W-Forward, S-Backwards, A-Left, D-Right, Y-Up, X-Down, U,H,J,K,N,M-Rotation
+The game can be played with keyboard and flystick.
 
-Select a brick with "space". After placing the brick in the correct angle (+/- 30°) you can change the player with "o".
+You can use the Fly-Stick to grab or push bricks out of the jenga tower.
+
+Also you can use the Fly-Stick Simulator: W-Forward, S-Backwards, A-Left, D-Right, Y-Up, X-Down, U,H,J,K,N,M-Rotation
+Select a brick with "space".
+
+After placing the brick in the correct angle (+/- 30°) you can change the player with "o".
 
 If tower falls while your turn your score increases.
 
-You can change number of players in DynamicTower Object.
 
 # Scripts:
 Script InteractableItem:
