@@ -9,7 +9,7 @@ Select a brick with "space".
 
 After placing the brick in the correct angle (+/- 30°) you can change the player with "o".
 
-If tower falls while your turn your score increases.
+If the tower falls while your turn you lose and your score increases.
 
 
 # Scripts:
