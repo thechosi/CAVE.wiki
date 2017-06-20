@@ -1,3 +1,11 @@
+# Jenga: 
+The tower consists of 54 wooden Jenga blocks. 
+You have to try to pull out one of the blocks and put it on the top of the tower in the right angle.
+After that it is the next players turn.
+The first player who doesn´t manage to put a brick on top because the tower falls loses the game.
+
+
+
 # Controls:
 
 The game can be played with keyboard and flystick.
