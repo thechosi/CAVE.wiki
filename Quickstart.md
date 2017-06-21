@@ -2,7 +2,7 @@ To integrate CAVE support into your Unity application there are a few steps to d
 
 ## 1. Integrate our package
 
-Import our unity package into your project. Just copy the content of the "Package" directory into your assets
+Import our unity package into your project. Just copy the content of the "Package" directory into your assets folder.
 
 ## 2. Add NodeManager
 
