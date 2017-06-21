@@ -52,3 +52,10 @@ The default GUI of Unity is not often used in virtual reality, but nevertheless 
 Similar to particle animations our package also support basic synchronization of animations.
 
 [**More...**](https://github.com/thechosi/CAVE/wiki/Animations)
+
+## What does not work in general?
+
+* Switching between multiple scenes might not work. So far we only tested one scene applications.
+* Never use FixedUpdate() as those are called by the non-deterministic Unity physics engine.
+
+Read the documentation of the above mentioned module to learn more about what our package does not support.
