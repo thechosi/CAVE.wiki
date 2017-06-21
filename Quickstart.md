@@ -2,9 +2,7 @@ To integrate CAVE support into your Unity application there are a few steps to d
 
 ## 1. Integrate our package
 
-Import our unity package into to your project
-
-_TODO: Add path to package_
+Import our unity package into your project. Just copy the content of the "Package" directory into your assets
 
 ## 2. Add NodeManager
 
@@ -23,3 +21,7 @@ You can find all necessary steps in the [synchronization](https://github.com/the
 ## 5. Customize CAVE config
 
 After building your project you can configure how your project should look like in the CAVE. See the [config tool documentation](https://github.com/thechosi/CAVE/wiki/ConfigTool) for further details how to do this.
+
+## 6. Optional: VRPN
+
+Before starting your project, you might also need to start the VRPN server (run VRPN_Server/vrpn_server.exe). This is only necessary if you use vrpn for tracking.
