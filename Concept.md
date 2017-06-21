@@ -14,22 +14,9 @@ At the end of every frame the client sends a package back to the server that he 
 
 In this way we make sure clients render the same state in every frame by just synchronizing a small bundle of input values. Also this method automatically ensures that the rendering speed is nearly the same on all machines.
 
-The only problem is that this works only if the rendering process is fully deterministic which is not true for Unity games. The whole physics calculation is totally random and there is now way to synchronize its random seeds.
+The only problem is that this works only if the rendering process is fully deterministic which is not true for Unity games. The whole physics calculation is totally random and there is no way to synchronize its random seeds.
 
-### Speed
-
-
-## Unity Network API
-
-To also synchronize all physics we used the Unity High Level Network API. By using NetworkTransform components it is possible to synchronize object transformations asynchronously over the network.
-
-In this concept the server sends at a specific rate the transformation of all objects with NetworkTransform components to all clients. These check at the end of every frame if they have received new transform messages and update their object transformations accordingly.
-
-The big advantage of this system is that it can synchronize a big number of objects without disturbing the rendering speed. The disadvantage is that in this way physics are not synchronized in every frame which means that their movement is not as fluently on clients as it is on the server.
-
-## Conclusion
-
-To get the best out of both worlds, we use both concepts in our project. In this way we get frame-wise synchronization, but also synchronization of rigid body objects.
+So everything which results of the rendering process like rigid body transformations or collision events needs to be synchronized in every frame. Obviously that might not be the fastest solution, but only in this way we can make sure, that computations which rely on those values calculate the same result on slaves and master.
 
 ## Class diagram
 
