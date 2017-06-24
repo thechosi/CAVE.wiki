@@ -2,7 +2,7 @@ To integrate CAVE support into your Unity application there are a few steps to d
 
 ## 1. Integrate our package
 
-Import our unity package into your project. Just copy the content of the "Package" directory into your assets folder.
+Import our unity package into to your project. Just copy the content of the "Package" directory into your assets folder.
 
 ## 2. Add NodeManager
 
@@ -10,7 +10,9 @@ In the directory Assets/Cave/Prefabs you should find a prefab called NodeManager
 
 ## 3. Adjust script execution order
 
-Make sure the script Cave.Synchronizer is executed before all other scripts: In Unity go to Edit -> Project Settings -> Script Execution Order. Now add the script Cave.Synchronizer and set its value to e.q. -100.
+Make sure the script Cave.Synchronizer is executed before all other scripts (In Unity go to Edit -> Project Settings -> Script Execution Order):
+* Add the script Cave.InstantiateNode and set its value to -200.
+* Add the script Cave.Synchronizer and set its value to -100.
 
 ## 4. Adjust your scripts
 
