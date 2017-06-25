@@ -4,6 +4,8 @@
 
 ### Specify your keys
 
+Every key, button and axis you want to use in your application has to be registered at the Synchronizer prefab.
+
 ### Replace methods
 
 All you have to do is to use the methods our package provides instead of the classic Unity ones.
