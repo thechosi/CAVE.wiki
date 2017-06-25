@@ -10,15 +10,15 @@ The lockstep algorithm is a wide known method for synchronizing without having t
 
 When starting your Unity appplication the Synchronizer script will try to establish the connection in the Update() method in the very first frame. 
 
-### Master
+#### Master
 
 The master waits until all configured slaves have been connected. **The whole application will be blocked until this happens, there is no timeout!**
 
-### Slave
+#### Slave
 
 The slaves try to connect to the master. If they fail, they will try again until the 5 seconds timeout is reached. If no connection could be established, the slave will exit.
 
-## Frame by frame
+### Frame by frame
 
 Here you can see what happens in every frame after the application start:
 
