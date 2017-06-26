@@ -4,9 +4,9 @@ The Info-Screen shows the actual Game Status
 
 # States of the Info Screen
 
-* Turn Player X: Shows whose turn is it?
+* Turn Player X: Shows whose turn it is
 * Player X lost: Shows which Player lost
-* Timer: Shows how long goes the actual game session
+* Timer: Shows how long the actual game session goes
 
 # Script:
 The Info Screen uses following Script `InfoScreenManager`
