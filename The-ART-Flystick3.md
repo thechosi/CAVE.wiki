@@ -10,9 +10,9 @@ Here an Image:
 | Button | Function |
 |---|---|
 | Trigger Button | Choose a menu option or a jenga stone |
-| Left Button | ??? |
+| Left Button | Open/Close Radialmenu |
 | Middle Button | Generate a Sphere for better Jenga experience |
-| Right Button | ??? |
+| Right Button | nothing |
 | Joystick | Set position of camera |
 
 # Technical Data
