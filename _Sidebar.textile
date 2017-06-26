@@ -30,8 +30,8 @@
 "Game-Logic":https://github.com/thechosi/CAVE/wiki/Game-Logic
 "Main Menu":https://github.com/thechosi/CAVE/wiki/Jenga-Menu
 "Radial Menu":https://github.com/thechosi/CAVE/wiki/Radial-Menu
-**TODO** "Flystick":https://github.com/thechosi/CAVE/wiki/The-ART-Flystick3
-**TODO** "Flystick Simulator":https://github.com/thechosi/CAVE/wiki/FlyStick-Simulator
+"Flystick":https://github.com/thechosi/CAVE/wiki/The-ART-Flystick3
+"Flystick Simulator":https://github.com/thechosi/CAVE/wiki/FlyStick-Simulator
 **TODO** "Info-Screen":https://github.com/thechosi/CAVE/wiki/Info-Screen
 
 *Driving Simulation*
