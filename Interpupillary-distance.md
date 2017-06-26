@@ -1,10 +1,10 @@
-Interpupillary distance is the distance between the pupils of each eye.
+**Interpupillary distance is the distance between the pupils of each eye.**
 
 Our brain uses the differences between the pictures we see with each eye to perceive depth.
 This means that we have to project two different pictures on each wall of the cave.
 When the user wears the shutter glasses they will open only for one eye everytime, so the right eye sees the right picture and the left eye sees the left picture.
 
-How does this work in unity?
+**How does this work in unity?**
 
 ![](https://github.com/thechosi/CAVE/blob/master/documentation/images/Interpupillary%20distance/Cameras.jpg)
 
