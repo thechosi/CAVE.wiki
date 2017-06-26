@@ -32,7 +32,7 @@
 "Radial Menu":https://github.com/thechosi/CAVE/wiki/Radial-Menu
 "Flystick":https://github.com/thechosi/CAVE/wiki/The-ART-Flystick3
 "Flystick Simulator":https://github.com/thechosi/CAVE/wiki/FlyStick-Simulator
-**TODO** "Info-Screen":https://github.com/thechosi/CAVE/wiki/Info-Screen
+"Info-Screen":https://github.com/thechosi/CAVE/wiki/Info-Screen
 
 *Driving Simulation*
 "Steering Wheel Integration":https://github.com/thechosi/CAVE/wiki/SteeringWheel
