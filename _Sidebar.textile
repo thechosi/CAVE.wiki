@@ -23,7 +23,7 @@
 "The Configuration-File":https://github.com/thechosi/CAVE/wiki/The-Configuration-file
 
 *Projection*
- **TODO** "Interpupillary distance":https://github.com/thechosi/CAVE/wiki/Interpupillary-distance
+"Interpupillary distance":https://github.com/thechosi/CAVE/wiki/Interpupillary-distance
 
 "*Jenga VR in Unity*":https://github.com/thechosi/CAVE/wiki/Jenga
 "Sounds & Music":https://github.com/thechosi/CAVE/wiki/Jenga-music
